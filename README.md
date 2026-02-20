@@ -1,87 +1,49 @@
-🚀 Yoseph Abebe
-Frontend Developer | App Developer | Problem Solver
-const yoseph = {
-  location: "Addis Ababa, Ethiopia 🇪🇹",
-  role: "Frontend Developer",
-  experience: "1+ Years",
-  focus: ["React", "Next.js", "React Native", "Node.js"],
-  passion: "Building intuitive digital tools that solve real-world problems"
-};
-👨‍💻 About Me
+👋 Hi, I'm Yoseph Abebe
+💻 Frontend Developer | 📱 App Developer | 🧠 Problem Solver
 
-I am a frontend developer with hands-on experience building responsive, user-focused web and mobile applications.
+🌍 Addis Ababa, Ethiopia
+🚀 Passionate about building clean, scalable, and user-focused applications
 
-I specialize in creating clean, scalable interfaces using modern technologies like React, Next.js, Tailwind CSS, and Node.js.
+🚀 About Me
 
-Currently working in Quality Assurance at MMCY Tech, where I:
+I’m a frontend developer with 1+ years of experience building responsive web and mobile applications.
 
-Analyze product requirements
+I specialize in React, Next.js, Tailwind CSS, and Node.js, creating intuitive digital products that solve real-world problems.
 
-Create detailed test plans
+Currently working in Quality Assurance at MMCY Tech, which strengthens my ability to:
 
-Validate performance, usability & security
+Write clean, reliable, production-ready code
 
-Collaborate closely with developers
+Understand system architecture deeply
 
-This gives me a strong edge in writing clean, test-aware, production-ready code.
+Build with performance and usability in mind
 
-🛠️ Tech Stack
-🚀 Frontend
+🛠 Tech Stack
+Frontend
 
-React.js
+React.js • Next.js • JavaScript (ES6+) • HTML5 • CSS3 • Tailwind CSS • React Native
 
-Next.js
+Backend
 
-JavaScript (ES6+)
+Node.js • Express.js • MySQL • Firebase
 
-HTML5
+Tools
 
-CSS3
+Git • GitHub • Postman • Vite • VS Code • Figma
 
-Tailwind CSS
-
-React Native
-
-🔥 Backend
-
-Node.js
-
-Express.js
-
-MySQL
-
-Firebase
-
-⚙️ Tools & Workflow
-
-Git & GitHub
-
-Postman
-
-Vite
-
-VS Code
-
-Figma
-
-🏆 Featured Project
+🏆 Highlight Project
 📱 School–Parent Communication Platform
 
-Final Year Project – Best Project Award
+A full-stack communication platform connecting schools, parents, and students.
 
-Built a scalable communication platform connecting schools, parents, and students.
+Built With:
+React Native • React.js • Node.js
 
-Tech Used:
+✔ Cross-platform mobile & web
+✔ Scalable backend
+✔ Real-world deployment concept
 
-React Native (Mobile App)
-
-React.js (Web App)
-
-Node.js (Backend API)
-
-✔ Cross-platform functionality
-✔ Real-time communication
-✔ Scalable architecture
+Awarded Best Final Year Project 🎓
 
 🎓 Certifications
 
@@ -91,24 +53,22 @@ Responsive Web Design – freeCodeCamp
 
 AI Career Essentials – ALX Ethiopia
 
-📈 Currently Working On
+📈 What I’m Focused On
 
-Improving system design skills
+Advanced frontend architecture
 
-Building advanced frontend portfolio projects
+System design fundamentals
 
-Combining AI + Frontend experiences
+Performance optimization
 
-Strengthening testing & QA automation knowledge
+Combining AI + frontend development
 
-🌍 Let's Connect
+📫 Let's Connect
 
 📧 yosephabebem@gmail.com
 
-📱 +251-979982287
+⚡ Developer Mindset
 
-💡 Developer Philosophy
-
-Clean code.
-Real impact.
-Continuous growth.
+Clean Code
+Real Impact
+Continuous Growth
