@@ -1,74 +1,93 @@
-👋 Hi, I'm Yoseph Abebe
-💻 Frontend Developer | 📱 App Developer | 🧠 Problem Solver
+# 👋 Hi, I'm Yoseph Abebe
 
-🌍 Addis Ababa, Ethiopia
-🚀 Passionate about building clean, scalable, and user-focused applications
+### 💻 Frontend Developer | 📱 App Developer | 🧠 Problem Solver
 
-🚀 About Me
+📍 Addis Ababa, Ethiopia  
+📧 yosephabebem@gmail.com  
 
-I’m a frontend developer with 1+ years of experience building responsive web and mobile applications.
+---
 
-I specialize in React, Next.js, Tailwind CSS, and Node.js, creating intuitive digital products that solve real-world problems.
+## 🚀 About Me
 
-Currently working in Quality Assurance at MMCY Tech, which strengthens my ability to:
+Frontend developer with 1+ years of experience building responsive, user-focused web and mobile applications.
 
-Write clean, reliable, production-ready code
+I specialize in modern technologies like **React, Next.js, Tailwind CSS, and Node.js**, creating clean, scalable, and intuitive digital products.
 
-Understand system architecture deeply
+Currently working in Quality Assurance at MMCY Tech, where I:
+- Analyze product requirements
+- Design structured test cases
+- Validate performance, security, and usability
+- Collaborate closely with developers to improve product quality
 
-Build with performance and usability in mind
+This experience strengthens my ability to write reliable, production-ready code.
 
-🛠 Tech Stack
-Frontend
+---
 
-React.js • Next.js • JavaScript (ES6+) • HTML5 • CSS3 • Tailwind CSS • React Native
+## 🛠 Tech Stack
 
-Backend
+### Frontend
+- React.js
+- Next.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Tailwind CSS
+- React Native
 
-Node.js • Express.js • MySQL • Firebase
+### Backend
+- Node.js
+- Express.js
+- MySQL
+- Firebase
 
-Tools
+### Tools
+- Git
+- GitHub
+- Postman
+- Vite
+- VS Code
+- Figma
 
-Git • GitHub • Postman • Vite • VS Code • Figma
+---
 
-🏆 Highlight Project
-📱 School–Parent Communication Platform
+## 🏆 Featured Project
+
+### 📱 School–Parent Communication Platform
 
 A full-stack communication platform connecting schools, parents, and students.
 
-Built With:
-React Native • React.js • Node.js
+**Tech Used:**
+- React Native (Mobile)
+- React.js (Web)
+- Node.js (Backend)
 
-✔ Cross-platform mobile & web
-✔ Scalable backend
-✔ Real-world deployment concept
+✔ Cross-platform support  
+✔ Scalable architecture  
+✔ Real-world use case  
 
-Awarded Best Final Year Project 🎓
+Awarded **Best Final Year Project**
 
-🎓 Certifications
+---
 
-Meta Front-End Developer Professional Certificate
+## 🎓 Certifications
 
-Responsive Web Design – freeCodeCamp
+- Meta Front-End Developer Professional Certificate  
+- Responsive Web Design – freeCodeCamp  
+- AI Career Essentials – ALX Ethiopia  
 
-AI Career Essentials – ALX Ethiopia
+---
 
-📈 What I’m Focused On
+## 📈 Currently Improving
 
-Advanced frontend architecture
+- Advanced frontend architecture  
+- System design fundamentals  
+- Performance optimization  
+- AI + Frontend integration  
 
-System design fundamentals
+---
 
-Performance optimization
+## 💡 Developer Philosophy
 
-Combining AI + frontend development
-
-📫 Let's Connect
-
-📧 yosephabebem@gmail.com
-
-⚡ Developer Mindset
-
-Clean Code
-Real Impact
-Continuous Growth
+> Clean Code.  
+> Real Impact.  
+> Continuous Growth.
