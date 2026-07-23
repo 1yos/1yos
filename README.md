@@ -1,93 +1,62 @@
-# 👋 Hi, I'm Yoseph Abebe
+# Hi, I'm Yoseph 👋
 
-### 💻 Frontend Developer | 📱 App Developer | 🧠 Problem Solver
+### Software Engineer | Audio Software Developer
 
-📍 Addis Ababa, Ethiopia  
-📧 yosephabebem@gmail.com  
+I'm passionate about building **high-performance software**, **modern web applications**, and **professional audio tools**.
 
----
-
-## 🚀 About Me
-
-Frontend developer with 1+ years of experience building responsive, user-focused web and mobile applications.
-
-I specialize in modern technologies like **React, Next.js, Tailwind CSS, and Node.js**, creating clean, scalable, and intuitive digital products.
-
-Currently working in Quality Assurance at MMCY Tech, where I:
-- Analyze product requirements
-- Design structured test cases
-- Validate performance, security, and usability
-- Collaborate closely with developers to improve product quality
-
-This experience strengthens my ability to write reliable, production-ready code.
+Currently exploring **C++**, **Rust**, **JUCE**, and **Digital Signal Processing (DSP)** while continuing to build scalable web applications with React and Next.js.
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 Current Focus
 
-### Frontend
-- React.js
-- Next.js
-- JavaScript (ES6+)
-- HTML5
-- CSS3
-- Tailwind CSS
-- React Native
-
-### Backend
-- Node.js
-- Express.js
-- MySQL
-- Firebase
-
-### Tools
-- Git
-- GitHub
-- Postman
-- Vite
-- VS Code
-- Figma
+- 🎸 Building **Aether Guitar Pedal Rack**
+- ⚡ Developing **Aether DSP** in Rust
+- 🎧 Learning Audio Software Engineering & DSP
+- 🌐 Building modern web applications
 
 ---
 
-## 🏆 Featured Project
+## 💻 Tech Stack
 
-### 📱 School–Parent Communication Platform
+**Languages**
 
-A full-stack communication platform connecting schools, parents, and students.
+`JavaScript` `TypeScript` `C++` `Rust`
 
-**Tech Used:**
-- React Native (Mobile)
-- React.js (Web)
-- Node.js (Backend)
+**Frontend**
 
-✔ Cross-platform support  
-✔ Scalable architecture  
-✔ Real-world use case  
+`React` `Next.js` `Tailwind CSS` `React Native`
 
-Awarded **Best Final Year Project**
+**Backend**
 
----
+`Node.js` `Express` `Firebase` `MySQL`
 
-## 🎓 Certifications
+**Audio**
 
-- Meta Front-End Developer Professional Certificate  
-- Responsive Web Design – freeCodeCamp  
-- AI Career Essentials – ALX Ethiopia  
+`JUCE` `DSP` `VST3` `Real-Time Audio`
 
 ---
 
-## 📈 Currently Improving
+## 📌 Featured Projects
 
-- Advanced frontend architecture  
-- System design fundamentals  
-- Performance optimization  
-- AI + Frontend integration  
+🎸 **Aether Guitar Pedal Rack**  
+A modular guitar pedalboard plugin built with JUCE.
+
+⚡ **Aether DSP**  
+A Rust-based DSP engine focused on reusable audio processing.
+
+📱 **School Communication Platform**  
+Award-winning React Native & React application.
 
 ---
 
-## 💡 Developer Philosophy
+## 🌱 Currently Learning
 
-> Clean Code.  
-> Real Impact.  
-> Continuous Growth.
+- Audio Software Engineering
+- DSP Algorithms
+- Software Architecture
+- Performance Optimization
+
+---
+
+> *"Build software that people genuinely enjoy using."*
